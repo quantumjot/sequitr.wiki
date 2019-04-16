@@ -5,5 +5,5 @@ Sequitr is a small, lightweight Python library for common image processing tasks
 Sequitr implements fully convolutional neural networks for image segmentation and classification. The library is designed to integrate with BayesianTracker.
 
 ## Sections
-1. Installation
+1. [Installation](https://github.com/quantumjot/sequitr/wiki/Installation)
 2. Training a model
