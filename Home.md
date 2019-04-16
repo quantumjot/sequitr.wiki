@@ -6,4 +6,4 @@ Sequitr implements fully convolutional neural networks for image segmentation an
 
 ## Sections
 1. [Installation](https://github.com/quantumjot/sequitr/wiki/Installation)
-2. Training a model
+2. [Training a model](https://github.com/quantumjot/sequitr/wiki/Training-models)
