@@ -1,5 +1,3 @@
-# Training segmentation and classification models
-
 ### Training data
 
 Training data should be organised as follows:
